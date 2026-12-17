@@ -1,16 +1,16 @@
 class Kittycad < Formula
   desc " is a command-line interface to Zoo for use in your terminal or your scripts."
   homepage "https://zoo.dev/docs/cli/manual"
-  url "https://dl.zoo.dev/releases/cli/v0.2.216/kittycad-cli.tar.gz"
-  sha256 "3edfea7e4e636b78b50dba55cb64a86c107d41e28d134ea189227b21d2ce2467"
+  url "https://dl.zoo.dev/releases/cli/v0.2.217/kittycad-cli.tar.gz"
+  sha256 "c81cc9f3712c6a52525157886b7026b7d74a61cfed04d931522879ce4b8c8e6f"
 
 
   # specify the target architectures for the binary files
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_darwin:  "07240f490db35ff0713c529fef98b54be73946f906c5e536cba9883323c5e560"
-    sha256 cellar: :any_skip_relocation, aarch64_darwin: "c3b78a482d9bf05181f5b27df824302892d17515308778a65914bb9bc2a92612"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "88b340cb95f7875541eaca4e5f6964ea919a71fb9031d44f89ecf0d1738869b4"
-    sha256 cellar: :any_skip_relocation, aarch64_linux:  "0fa727329b5e12c197aa13cafaf3cc156d99be76140ec34ebeea0c40dfe4a232"
+    sha256 cellar: :any_skip_relocation, x86_64_darwin:  "ece3e9928d08093338f5ce71f85314af4d2a9be3a4f8661517d3bc48d8ed9108"
+    sha256 cellar: :any_skip_relocation, aarch64_darwin: "64e5959c019316a8fdf0d2127331ad494acb87f7057073c8c99c750313e6ac58"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:   "068535fe36932a75f0b6fbbd3d0317a711de54ac7bb84180c68bb26f9e9428b7"
+    sha256 cellar: :any_skip_relocation, aarch64_linux:  "0544b04503ce63cbc3d450485afa2df6ec9e6293f4ed895b7e0f70010329a689"
   end
 
   def install
